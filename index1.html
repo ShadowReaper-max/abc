@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+      <style>
+      .a {
+        font-size:105px;
+        color: white;
+      }
+      .lol {
+        font-size:50px;
+      }
+      button{
+        background:trsnsparent;
+        color:white;
+        padding:10px 20px;
+        border:2px solid blacl;
+        cursor:pointer;
+        margin-right: 100px;
+      }
+      .math{
+          margin-right:247px;
+          color: #fff;
+      }
+      .science{
+        margin-right: 225px;
+        color: #fff;
+     }
+      .social{
+        margin-right: 151px;
+        color: #fff;
+      }
+      .comp{
+        margin-right: 203px;
+        color: #fff;
+      }
+      .eng{
+        margin-right: 220px;
+        color: #fff;
+      }
+      .ben{
+        margin-right: 97px;
+        color: #fff;
+      }
+
+
+      button{
+        background-color: black;
+      }
+      body{
+        background-image: url('purple mountain.jpg') ;
+      background-repeat: no-repeat;
+      background-size: 1900px 950px;
+      }
+      p{
+        color: #fff;
+      }
+      label{
+        color: #fff;
+      }
+
+      .math:hover{ cursor:pointer;}
+      .science:hover{cursor:pointer;}
+      .social:hover{cursor:pointer;}
+      .comp:hover{cursor:pointer;}
+      .eng:hover{cursor:pointer;}
+      .ben:hover{cursor:pointer;}
+      button:active{ background-color:black}
+      </style>
+  </head>
+  <body >
+
+    <h1 class="a"> <center> ABC foundation </center></h1>
+    <BR>
+    <BR>
+    <BR>
+    <BR>
+    <h2> <CENTER> <span class="lol">CHOOSE SUBJECT </span> </CENTER></h2>
+    <p style =" font-size:25px;">
+      <form>
+    <label class="math">Math</label>
+
+    <input type="checkbox" 
+      onclick="addnumber(this)">
+
+      
+  </input>
+
+
+    <label > Total fees required ₹ 700</label><br><br>
+
+    <label  class="science">science</label>
+    <input type="checkbox"
+      onclick="addnumber(this)">
+
+      
+  </input>
+
+    <label > Total fees required ₹ 700</label><br><br>
+
+    <label  class="social">Social Science</label>
+
+    <input type="checkbox"
+      onclick="addnumber(this)">
+
+      
+  </input>
+
+    <label > Total fees required ₹ 700</label><br><br>
+
+    <label  class="comp">computer</label>
+
+    <input type="checkbox"
+      onclick="addnumber(this)">
+    </input >
+
+    <label> Total fees required ₹700</label><br><br>
+
+    <label  class="eng">English</label>
+
+    <input type="checkbox"
+      onclick="addnumber(this)">
+    </input>
+
+    <label > Total fees required ₹700</label
+ ><br><br>
+
+    <label  class="ben">Bemgali & sanskrit</label
+ >
+
+    <input type="checkbox"
+    onclick="addnumber(this)">
+    </input
+>
+
+    <label > Total fees required ₹700</label
+ >
+    </form>
+
+    </p>
+    <hr width="100%;" size="5px" color="black">
+    <label  style="font-size: 40px; color:white;">Total fees to pay :
+
+    </label > <h2><p id="result">0</p></h2>
+
+    <a href="admissionFee.html"><h2><button> Click here to pay the money </button></h2></a>
+    
+
+
+    <script>
+      let fee = 0
+      const names = ["Phonepay", "SBI", "ICIC"]
+
+
+      function addnumber(checkbox){
+      if(checkbox.checked){
+        fee += 700
+      }
+      else{
+        fee -= 700
+      }
+
+      document.getElementById("result").innerText =
+      fee
+
+      }
+      function Upi(){
+
+      names.forEach((word, index) =>{
+      words[index] = word.toUpperCase()
+      })
+
+      document.getElementById("namelist").innerHTML
+      = names
+      }
+
+
+
+    </script>
+
+
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        span{
+            padding: 20px ;
+            background-color: white;
+            font-size: 20px;
+            color: white;
+            animation: upi 1s ease-in 0.15s 1  forwards; 
+        }
+            h2{
+            font-size: 20px;
+            color: white;
+       
+            }
+               .button{
+                border:none;
+                background-color: black;
+                color: white;
+                text-align: center;
+                padding: 10px;
+                margin: 10px;
+                transition: 1s;
+            }
+            .button:hover{
+                opacity: 0.4;
+            }
+            .button:active{
+                opacity:0.7;
+            }
+            body{
+               background-image: url('purple mountain.jpg') ;
+               background-repeat: no-repeat;
+               background-size: 1900px 1000px;
+               margin: 0; 
+            }
+             
+        
+            @keyframes upi{
+                0%{  padding: 20px ;
+            font-size: 20px;
+            color: white;
+            }
+            30%{  padding: 20px ;
+            background: white;
+            font-size: 20px;
+            }
+            50%{
+                background-color:orange ;
+                padding-left:50px ;
+                padding-right:50px;
+                border-radius:25px;
+               
+            }
+            100%{
+                background-color: red;
+                padding-left: 75px;
+                padding-right: 75px;
+                border-radius:50px ;
+                text-align: center;
+                margin-left: 200px;
+                margin-right: 200px;
+                
+            }
+            }
+        
+
+    </style>
+</head>
+<body>
+<br><br><br><br><br><br><br><br>
+    <center><span> Completed Succesfully </span></center>
+    <br><br><br><br><br>
+    <h2 style="color: #fff;"><center>Thank you for your payment. Your transaction has been successfully processed.</center> </h2>
+    <br><br><br><br><br>
+    <center><button class="button" onclick="js()" style="color: #fff;">Click Here to Get The User ID</button></center>
+    <center><h2 style="color: #fff;"><a href="D:\abc foundation project\index.html">page of login </a></h2></center>
+   <h2><center><div id="ah"><u></u></div></center></h2>
+
+    <script>
+        let value = 0
+
+        function js(){
+     value += 1
+     document.getElementById("ah").innerText = "your student id is:"+"  "+ "student" +"  "+ value
+    }
+    </script>
+    
+</body>
+</html>
